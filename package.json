@@ -1,0 +1,41 @@
+{
+  "name": "whatsapp-bulk-sender",
+  "version": "1.0.0",
+  "description": "Chrome extension for bulk messaging through WhatsApp Web",
+  "main": "manifest.json",
+  "scripts": {
+    "test": "echo 'No tests specified yet'",
+    "package": "echo 'Creating CRX package...' && echo 'Use Chrome extension tools to create CRX'",
+    "dev": "echo 'Load unpacked extension in Chrome from this directory'"
+  },
+  "keywords": [
+    "whatsapp",
+    "bulk-messaging",
+    "chrome-extension",
+    "messaging",
+    "automation"
+  ],
+  "author": "WhatsApp Bulk Sender Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/whatsapp-bulk-sender.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/whatsapp-bulk-sender/issues"
+  },
+  "homepage": "https://github.com/your-username/whatsapp-bulk-sender#readme",
+  "engines": {
+    "chrome": ">=88.0"
+  },
+  "manifest": {
+    "version": "3",
+    "permissions": [
+      "activeTab",
+      "storage"
+    ],
+    "host_permissions": [
+      "https://web.whatsapp.com/*"
+    ]
+  }
+}
